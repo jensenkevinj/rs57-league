@@ -152,7 +152,7 @@
       "label": "Week 12 High Score",
       "paid": false,
       "season": 2026,
-      "winner_manager_id": null
+      "winner_manager_id": "t10"
     },
     {
       "amount": 10,
@@ -182,15 +182,15 @@
       "week": 2
     },
     {
-      "espn_player_id": 3117251,
+      "espn_player_id": 4429795,
       "manager_ids": [
-        "t3"
+        "t8"
       ],
-      "player_name": "Christian McCaffrey",
-      "points": 44.3,
+      "player_name": "Jahmyr Gibbs",
+      "points": 45.7,
       "position": "RB",
       "season": 2026,
-      "week": 10
+      "week": 12
     },
     {
       "espn_player_id": 4685472,
@@ -237,75 +237,75 @@
       ]
     },
     "season": 2026,
-    "through_week": 10
+    "through_week": 11
   },
   "review": {
     "consolation_winner_manager_ids": [],
     "issues": [],
     "warnings": [
-      "only 11 of 14 regular-season weeks have results; the weekly high score prizes for the rest cannot be awarded yet"
+      "only 12 of 14 regular-season weeks have results; the weekly high score prizes for the rest cannot be awarded yet"
     ]
   },
   "season": 2026,
   "season_points": [
     {
       "manager_id": "t3",
-      "points": 1424.78,
-      "season": 2026
-    },
-    {
-      "manager_id": "t2",
-      "points": 1291.66,
+      "points": 1540.2,
       "season": 2026
     },
     {
       "manager_id": "t11",
-      "points": 1274.9,
+      "points": 1416.0,
+      "season": 2026
+    },
+    {
+      "manager_id": "t2",
+      "points": 1367.4,
       "season": 2026
     },
     {
       "manager_id": "t10",
-      "points": 1215.16,
+      "points": 1357.78,
       "season": 2026
     },
     {
       "manager_id": "t6",
-      "points": 1195.86,
+      "points": 1304.08,
       "season": 2026
     },
     {
       "manager_id": "t8",
-      "points": 1111.86,
-      "season": 2026
-    },
-    {
-      "manager_id": "t1",
-      "points": 1053.52,
+      "points": 1224.1,
       "season": 2026
     },
     {
       "manager_id": "t7",
-      "points": 1053.24,
+      "points": 1172.78,
       "season": 2026
     },
     {
-      "manager_id": "t9",
-      "points": 1005.7,
+      "manager_id": "t1",
+      "points": 1168.28,
       "season": 2026
     },
     {
       "manager_id": "t4",
-      "points": 995.52,
+      "points": 1111.86,
+      "season": 2026
+    },
+    {
+      "manager_id": "t9",
+      "points": 1081.4,
       "season": 2026
     },
     {
       "manager_id": "t5",
-      "points": 976.54,
+      "points": 1077.58,
       "season": 2026
     },
     {
       "manager_id": "t12",
-      "points": 921.84,
+      "points": 1014.74,
       "season": 2026
     }
   ],
@@ -323,7 +323,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ]
   },
   "standings": [
@@ -332,41 +333,41 @@
       "losses": 2,
       "manager_id": "t3",
       "playoff_seed": 1,
-      "points_against": 1065.86,
-      "points_for": 1424.78,
+      "points_against": 1166.9,
+      "points_for": 1540.2,
       "season": 2026,
       "ties": 0,
-      "wins": 9
+      "wins": 10
     },
     {
       "final_rank": null,
       "losses": 3,
       "manager_id": "t2",
       "playoff_seed": 2,
-      "points_against": 1093.88,
-      "points_for": 1291.66,
+      "points_against": 1169.58,
+      "points_for": 1367.4,
       "season": 2026,
       "ties": 0,
-      "wins": 8
-    },
-    {
-      "final_rank": null,
-      "losses": 3,
-      "manager_id": "t8",
-      "playoff_seed": 5,
-      "points_against": 985.8,
-      "points_for": 1111.86,
-      "season": 2026,
-      "ties": 0,
-      "wins": 8
+      "wins": 9
     },
     {
       "final_rank": null,
       "losses": 4,
+      "manager_id": "t8",
+      "playoff_seed": 6,
+      "points_against": 1100.56,
+      "points_for": 1224.1,
+      "season": 2026,
+      "ties": 0,
+      "wins": 8
+    },
+    {
+      "final_rank": null,
+      "losses": 5,
       "manager_id": "t11",
       "playoff_seed": 3,
-      "points_against": 1163.3,
-      "points_for": 1274.9,
+      "points_against": 1305.92,
+      "points_for": 1416.0,
       "season": 2026,
       "ties": 0,
       "wins": 7
@@ -376,63 +377,63 @@
       "losses": 5,
       "manager_id": "t6",
       "playoff_seed": 4,
-      "points_against": 1214.04,
-      "points_for": 1195.86,
+      "points_against": 1306.94,
+      "points_for": 1304.08,
+      "season": 2026,
+      "ties": 0,
+      "wins": 7
+    },
+    {
+      "final_rank": null,
+      "losses": 6,
+      "manager_id": "t10",
+      "playoff_seed": 5,
+      "points_against": 1343.2,
+      "points_for": 1357.78,
       "season": 2026,
       "ties": 0,
       "wins": 6
     },
     {
       "final_rank": null,
-      "losses": 6,
-      "manager_id": "t10",
-      "playoff_seed": 6,
-      "points_against": 1202.1,
-      "points_for": 1215.16,
-      "season": 2026,
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "final_rank": null,
-      "losses": 6,
-      "manager_id": "t9",
-      "playoff_seed": 7,
-      "points_against": 1176.14,
-      "points_for": 1005.7,
-      "season": 2026,
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "final_rank": null,
-      "losses": 6,
-      "manager_id": "t4",
-      "playoff_seed": 10,
-      "points_against": 1028.12,
-      "points_for": 995.52,
-      "season": 2026,
-      "ties": 0,
-      "wins": 5
-    },
-    {
-      "final_rank": null,
       "losses": 7,
       "manager_id": "t7",
-      "playoff_seed": 9,
-      "points_against": 1094.3,
-      "points_for": 1053.24,
+      "playoff_seed": 8,
+      "points_against": 1210.64,
+      "points_for": 1172.78,
       "season": 2026,
       "ties": 0,
-      "wins": 4
+      "wins": 5
     },
     {
       "final_rank": null,
       "losses": 7,
-      "manager_id": "t5",
-      "playoff_seed": 11,
-      "points_against": 1173.68,
-      "points_for": 976.54,
+      "manager_id": "t4",
+      "playoff_seed": 10,
+      "points_against": 1147.66,
+      "points_for": 1111.86,
+      "season": 2026,
+      "ties": 0,
+      "wins": 5
+    },
+    {
+      "final_rank": null,
+      "losses": 7,
+      "manager_id": "t9",
+      "playoff_seed": 9,
+      "points_against": 1251.88,
+      "points_for": 1081.4,
+      "season": 2026,
+      "ties": 0,
+      "wins": 5
+    },
+    {
+      "final_rank": null,
+      "losses": 8,
+      "manager_id": "t1",
+      "playoff_seed": 7,
+      "points_against": 1279.66,
+      "points_for": 1168.28,
       "season": 2026,
       "ties": 0,
       "wins": 4
@@ -440,21 +441,21 @@
     {
       "final_rank": null,
       "losses": 8,
-      "manager_id": "t1",
-      "playoff_seed": 8,
-      "points_against": 1167.42,
-      "points_for": 1053.52,
+      "manager_id": "t5",
+      "playoff_seed": 11,
+      "points_against": 1289.1,
+      "points_for": 1077.58,
       "season": 2026,
       "ties": 0,
-      "wins": 3
+      "wins": 4
     },
     {
       "final_rank": null,
-      "losses": 9,
+      "losses": 10,
       "manager_id": "t12",
       "playoff_seed": 12,
-      "points_against": 1155.94,
-      "points_for": 921.84,
+      "points_against": 1264.16,
+      "points_for": 1014.74,
       "season": 2026,
       "ties": 0,
       "wins": 2
@@ -557,11 +558,11 @@
   },
   "unlucky": {
     "manager_ids": [
-      "t1"
+      "t11"
     ],
-    "points": 125.32,
+    "points": 141.1,
     "season": 2026,
-    "week": 5
+    "week": 12
   },
   "weekly_high_scores": [
     {
@@ -651,6 +652,14 @@
       "points": 110.9,
       "season": 2026,
       "week": 11
+    },
+    {
+      "manager_ids": [
+        "t10"
+      ],
+      "points": 142.62,
+      "season": 2026,
+      "week": 12
     }
   ]
 }

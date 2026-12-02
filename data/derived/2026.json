@@ -297,12 +297,6 @@
       "position": "WR"
     },
     {
-      "espn_player_id": 3122840,
-      "name": "Deshaun Watson",
-      "nfl_team": "CLE",
-      "position": "QB"
-    },
-    {
       "espn_player_id": 3126486,
       "name": "Deebo Samuel Sr.",
       "nfl_team": "SF",
@@ -1194,7 +1188,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 73,
+    "waiver_bases_verified": 72,
     "warnings": []
   },
   "roster": [
@@ -2763,15 +2757,6 @@
       "manager_id": "t9",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-11-27T13:59:08.314000",
-      "base_salary": 0,
-      "espn_player_id": 3122840,
-      "kept_prior_year": false,
-      "manager_id": "t9",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-21T07:11:00.887000",
