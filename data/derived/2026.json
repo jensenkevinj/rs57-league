@@ -69,12 +69,6 @@
       "position": "DEF"
     },
     {
-      "espn_player_id": -16030,
-      "name": "Jaguars D/ST",
-      "nfl_team": "JAX",
-      "position": "DEF"
-    },
-    {
       "espn_player_id": -16028,
       "name": "Commanders D/ST",
       "nfl_team": "WSH",
@@ -84,6 +78,12 @@
       "espn_player_id": -16027,
       "name": "Buccaneers D/ST",
       "nfl_team": "TB",
+      "position": "DEF"
+    },
+    {
+      "espn_player_id": -16025,
+      "name": "49ers D/ST",
+      "nfl_team": "SF",
       "position": "DEF"
     },
     {
@@ -151,12 +151,6 @@
       "name": "Bills D/ST",
       "nfl_team": "BUF",
       "position": "DEF"
-    },
-    {
-      "espn_player_id": 12483,
-      "name": "Matthew Stafford",
-      "nfl_team": "LAR",
-      "position": "QB"
     },
     {
       "espn_player_id": 14880,
@@ -795,12 +789,6 @@
       "position": "TE"
     },
     {
-      "espn_player_id": 4431492,
-      "name": "Roman Wilson",
-      "nfl_team": "PIT",
-      "position": "WR"
-    },
-    {
       "espn_player_id": 4431611,
       "name": "Caleb Williams",
       "nfl_team": "CHI",
@@ -951,6 +939,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4682648,
+      "name": "Malachi Fields",
+      "nfl_team": "NYG",
+      "position": "WR"
+    },
+    {
       "espn_player_id": 4685247,
       "name": "Braelon Allen",
       "nfl_team": "NYJ",
@@ -979,6 +973,12 @@
       "name": "Tetairoa McMillan",
       "nfl_team": "CAR",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4685504,
+      "name": "Sam Roush",
+      "nfl_team": "CHI",
+      "position": "TE"
     },
     {
       "espn_player_id": 4685512,
@@ -1188,7 +1188,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 72,
+    "waiver_bases_verified": 73,
     "warnings": []
   },
   "roster": [
@@ -1778,13 +1778,13 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 1,
-      "espn_player_id": 12483,
+      "acquired_at": "2026-12-02T08:08:46.441000",
+      "base_salary": 11,
+      "espn_player_id": -16025,
       "kept_prior_year": false,
       "manager_id": "t2",
       "season": 2026,
-      "source": "draft"
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-04T02:31:43.289000",
@@ -1841,15 +1841,6 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-11-21T19:47:30.980000",
-      "base_salary": 0,
-      "espn_player_id": 4431492,
-      "kept_prior_year": false,
-      "manager_id": "t2",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 20,
       "espn_player_id": 4432620,
@@ -1862,6 +1853,15 @@
       "acquired_at": "2026-11-25T08:44:56.179000",
       "base_salary": 0,
       "espn_player_id": 4568490,
+      "kept_prior_year": false,
+      "manager_id": "t2",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
+      "acquired_at": "2026-12-02T08:08:46.440000",
+      "base_salary": 11,
+      "espn_player_id": 4682648,
       "kept_prior_year": false,
       "manager_id": "t2",
       "season": 2026,
@@ -1909,15 +1909,6 @@
       "espn_player_id": 4912274,
       "kept_prior_year": false,
       "manager_id": "t2",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
-      "acquired_at": "2026-10-29T12:51:38.970000",
-      "base_salary": 0,
-      "espn_player_id": -16030,
-      "kept_prior_year": false,
-      "manager_id": "t3",
       "season": 2026,
       "source": "waiver"
     },
@@ -2033,6 +2024,15 @@
       "acquired_at": "2026-11-23T12:49:14.946000",
       "base_salary": 0,
       "espn_player_id": 4575131,
+      "kept_prior_year": false,
+      "manager_id": "t3",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
+      "acquired_at": "2026-12-02T08:08:46.441000",
+      "base_salary": 0,
+      "espn_player_id": 4685504,
       "kept_prior_year": false,
       "manager_id": "t3",
       "season": 2026,
