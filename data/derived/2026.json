@@ -231,12 +231,6 @@
       "position": "RB"
     },
     {
-      "espn_player_id": 3045147,
-      "name": "James Conner",
-      "nfl_team": "ARI",
-      "position": "RB"
-    },
-    {
       "espn_player_id": 3046439,
       "name": "Hunter Henry",
       "nfl_team": "NE",
@@ -306,6 +300,12 @@
       "espn_player_id": 3139477,
       "name": "Patrick Mahomes",
       "nfl_team": "KC",
+      "position": "QB"
+    },
+    {
+      "espn_player_id": 3912547,
+      "name": "Sam Darnold",
+      "nfl_team": "SEA",
       "position": "QB"
     },
     {
@@ -439,6 +439,12 @@
       "name": "DeVonta Smith",
       "nfl_team": "PHI",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4241985,
+      "name": "J.K. Dobbins",
+      "nfl_team": "FA",
+      "position": "RB"
     },
     {
       "espn_player_id": 4242335,
@@ -1188,7 +1194,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 73,
+    "waiver_bases_verified": 74,
     "warnings": []
   },
   "roster": [
@@ -1499,15 +1505,6 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-11-18T15:23:12.959000",
-      "base_salary": 0,
-      "espn_player_id": 3045147,
-      "kept_prior_year": false,
-      "manager_id": "t11",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
       "acquired_at": "2026-09-05T07:06:26.076000",
       "base_salary": 0,
       "espn_player_id": 3116406,
@@ -1524,6 +1521,15 @@
       "manager_id": "t11",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-02T19:53:41.945000",
+      "base_salary": 0,
+      "espn_player_id": 4241985,
+      "kept_prior_year": false,
+      "manager_id": "t11",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-04T02:31:43.289000",
@@ -2757,6 +2763,15 @@
       "manager_id": "t9",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-02T13:37:39.465000",
+      "base_salary": 0,
+      "espn_player_id": 3912547,
+      "kept_prior_year": false,
+      "manager_id": "t9",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-21T07:11:00.887000",
