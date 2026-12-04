@@ -393,16 +393,16 @@
       "position": "RB"
     },
     {
+      "espn_player_id": 4040761,
+      "name": "Devin Singletary",
+      "nfl_team": "NYG",
+      "position": "RB"
+    },
+    {
       "espn_player_id": 4047365,
       "name": "Josh Jacobs",
       "nfl_team": "GB",
       "position": "RB"
-    },
-    {
-      "espn_player_id": 4047646,
-      "name": "A.J. Brown",
-      "nfl_team": "NE",
-      "position": "WR"
     },
     {
       "espn_player_id": 4047650,
@@ -433,6 +433,12 @@
       "name": "Chuba Hubbard",
       "nfl_team": "CAR",
       "position": "RB"
+    },
+    {
+      "espn_player_id": 4241463,
+      "name": "Jerry Jeudy",
+      "nfl_team": "CLE",
+      "position": "WR"
     },
     {
       "espn_player_id": 4241478,
@@ -513,9 +519,9 @@
       "position": "TE"
     },
     {
-      "espn_player_id": 4360689,
-      "name": "Tyler Shough",
-      "nfl_team": "NO",
+      "espn_player_id": 4360698,
+      "name": "Joe Milton III",
+      "nfl_team": "PHI",
       "position": "QB"
     },
     {
@@ -558,12 +564,6 @@
       "espn_player_id": 4362238,
       "name": "Chase Brown",
       "nfl_team": "CIN",
-      "position": "RB"
-    },
-    {
-      "espn_player_id": 4362478,
-      "name": "Emari Demercado",
-      "nfl_team": "HOU",
       "position": "RB"
     },
     {
@@ -625,12 +625,6 @@
       "name": "Dalton Kincaid",
       "nfl_team": "BUF",
       "position": "TE"
-    },
-    {
-      "espn_player_id": 4426338,
-      "name": "Bo Nix",
-      "nfl_team": "DEN",
-      "position": "QB"
     },
     {
       "espn_player_id": 4426348,
@@ -901,6 +895,12 @@
       "name": "Jacory Croskey-Merritt",
       "nfl_team": "WSH",
       "position": "RB"
+    },
+    {
+      "espn_player_id": 4576297,
+      "name": "AJ Barner",
+      "nfl_team": "SEA",
+      "position": "TE"
     },
     {
       "espn_player_id": 4595348,
@@ -1194,7 +1194,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 74,
+    "waiver_bases_verified": 75,
     "warnings": []
   },
   "roster": [
@@ -1433,9 +1433,9 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-11-18T09:02:19.823000",
+      "acquired_at": "2026-12-04T13:27:18.712000",
       "base_salary": 0,
-      "espn_player_id": 4426338,
+      "espn_player_id": 4360698,
       "kept_prior_year": false,
       "manager_id": "t10",
       "season": 2026,
@@ -1640,18 +1640,9 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 35,
-      "espn_player_id": 4047646,
-      "kept_prior_year": true,
-      "manager_id": "t12",
-      "season": 2026,
-      "source": "draft"
-    },
-    {
-      "acquired_at": "2026-09-23T07:39:15.772000",
-      "base_salary": 12,
-      "espn_player_id": 4360689,
+      "acquired_at": "2026-12-03T23:07:57.361000",
+      "base_salary": 0,
+      "espn_player_id": 4040761,
       "kept_prior_year": false,
       "manager_id": "t12",
       "season": 2026,
@@ -1710,6 +1701,15 @@
       "manager_id": "t12",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-03T23:05:53.734000",
+      "base_salary": 0,
+      "espn_player_id": 4576297,
+      "kept_prior_year": false,
+      "manager_id": "t12",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-01T07:17:59.167000",
@@ -2540,9 +2540,9 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-11-20T00:32:47.879000",
+      "acquired_at": "2026-12-03T14:28:59.873000",
       "base_salary": 0,
-      "espn_player_id": 4362478,
+      "espn_player_id": 4241463,
       "kept_prior_year": false,
       "manager_id": "t7",
       "season": 2026,

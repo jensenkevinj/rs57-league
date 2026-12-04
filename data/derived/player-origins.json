@@ -544,6 +544,11 @@
       "source": "draft_year"
     },
     {
+      "espn_player_id": 4360698,
+      "first_nfl_season": 2024,
+      "source": "draft_year"
+    },
+    {
       "espn_player_id": 4360761,
       "first_nfl_season": 2023,
       "source": "draft_year"
@@ -1006,6 +1011,11 @@
     {
       "espn_player_id": 4575131,
       "first_nfl_season": 2025,
+      "source": "draft_year"
+    },
+    {
+      "espn_player_id": 4576297,
+      "first_nfl_season": 2024,
       "source": "draft_year"
     },
     {
