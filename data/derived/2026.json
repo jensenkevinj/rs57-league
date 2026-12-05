@@ -93,6 +93,12 @@
       "position": "DEF"
     },
     {
+      "espn_player_id": -16021,
+      "name": "Eagles D/ST",
+      "nfl_team": "PHI",
+      "position": "DEF"
+    },
+    {
       "espn_player_id": -16016,
       "name": "Vikings D/ST",
       "nfl_team": "MIN",
@@ -126,12 +132,6 @@
       "espn_player_id": -16007,
       "name": "Broncos D/ST",
       "nfl_team": "DEN",
-      "position": "DEF"
-    },
-    {
-      "espn_player_id": -16006,
-      "name": "Cowboys D/ST",
-      "nfl_team": "DAL",
       "position": "DEF"
     },
     {
@@ -2477,9 +2477,9 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-11-25T12:38:57.521000",
+      "acquired_at": "2026-12-04T23:21:13.187000",
       "base_salary": 0,
-      "espn_player_id": -16006,
+      "espn_player_id": -16021,
       "kept_prior_year": false,
       "manager_id": "t7",
       "season": 2026,
