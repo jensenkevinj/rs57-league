@@ -987,12 +987,6 @@
       "position": "TE"
     },
     {
-      "espn_player_id": 4685512,
-      "name": "Jadarian Price",
-      "nfl_team": "SEA",
-      "position": "RB"
-    },
-    {
       "espn_player_id": 4685702,
       "name": "Quinshon Judkins",
       "nfl_team": "CLE",
@@ -1015,6 +1009,12 @@
       "name": "Mike Washington Jr.",
       "nfl_team": "LV",
       "position": "RB"
+    },
+    {
+      "espn_player_id": 4688380,
+      "name": "Cam Ward",
+      "nfl_team": "TEN",
+      "position": "QB"
     },
     {
       "espn_player_id": 4688813,
@@ -1194,7 +1194,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 75,
+    "waiver_bases_verified": 76,
     "warnings": []
   },
   "roster": [
@@ -1469,13 +1469,13 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 26,
-      "espn_player_id": 4685512,
+      "acquired_at": "2026-12-05T20:40:57.311000",
+      "base_salary": 0,
+      "espn_player_id": 4688380,
       "kept_prior_year": false,
       "manager_id": "t10",
       "season": 2026,
-      "source": "draft"
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-30T07:47:38.561000",
