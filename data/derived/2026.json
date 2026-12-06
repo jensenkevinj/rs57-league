@@ -585,6 +585,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4368003,
+      "name": "Andrei Iosivas",
+      "nfl_team": "CIN",
+      "position": "WR"
+    },
+    {
       "espn_player_id": 4371733,
       "name": "Kenny Gainwell",
       "nfl_team": "TB",
@@ -979,12 +985,6 @@
       "name": "Tetairoa McMillan",
       "nfl_team": "CAR",
       "position": "WR"
-    },
-    {
-      "espn_player_id": 4685504,
-      "name": "Sam Roush",
-      "nfl_team": "CHI",
-      "position": "TE"
     },
     {
       "espn_player_id": 4685702,
@@ -1991,6 +1991,15 @@
       "source": "draft"
     },
     {
+      "acquired_at": "2026-12-06T17:56:44.520000",
+      "base_salary": 0,
+      "espn_player_id": 4368003,
+      "kept_prior_year": false,
+      "manager_id": "t3",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-09-30T15:48:58.943000",
       "base_salary": 52,
       "espn_player_id": 4379399,
@@ -2030,15 +2039,6 @@
       "acquired_at": "2026-11-23T12:49:14.946000",
       "base_salary": 0,
       "espn_player_id": 4575131,
-      "kept_prior_year": false,
-      "manager_id": "t3",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
-      "acquired_at": "2026-12-02T08:08:46.441000",
-      "base_salary": 0,
-      "espn_player_id": 4685504,
       "kept_prior_year": false,
       "manager_id": "t3",
       "season": 2026,
