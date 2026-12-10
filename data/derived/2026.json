@@ -69,15 +69,15 @@
       "position": "DEF"
     },
     {
-      "espn_player_id": -16028,
-      "name": "Commanders D/ST",
-      "nfl_team": "WSH",
-      "position": "DEF"
-    },
-    {
       "espn_player_id": -16027,
       "name": "Buccaneers D/ST",
       "nfl_team": "TB",
+      "position": "DEF"
+    },
+    {
+      "espn_player_id": -16026,
+      "name": "Seahawks D/ST",
+      "nfl_team": "SEA",
       "position": "DEF"
     },
     {
@@ -108,6 +108,12 @@
       "espn_player_id": -16014,
       "name": "Rams D/ST",
       "nfl_team": "LAR",
+      "position": "DEF"
+    },
+    {
+      "espn_player_id": -16013,
+      "name": "Raiders D/ST",
+      "nfl_team": "LV",
       "position": "DEF"
     },
     {
@@ -303,12 +309,6 @@
       "position": "QB"
     },
     {
-      "espn_player_id": 3912547,
-      "name": "Sam Darnold",
-      "nfl_team": "SEA",
-      "position": "QB"
-    },
-    {
       "espn_player_id": 3915416,
       "name": "DJ Moore",
       "nfl_team": "BUF",
@@ -390,12 +390,6 @@
       "espn_player_id": 4038815,
       "name": "Rico Dowdle",
       "nfl_team": "PIT",
-      "position": "RB"
-    },
-    {
-      "espn_player_id": 4040761,
-      "name": "Devin Singletary",
-      "nfl_team": "NYG",
       "position": "RB"
     },
     {
@@ -631,6 +625,12 @@
       "name": "Dalton Kincaid",
       "nfl_team": "BUF",
       "position": "TE"
+    },
+    {
+      "espn_player_id": 4426338,
+      "name": "Bo Nix",
+      "nfl_team": "DEN",
+      "position": "QB"
     },
     {
       "espn_player_id": 4426348,
@@ -877,6 +877,12 @@
       "name": "Garrett Wilson",
       "nfl_team": "NYJ",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4569682,
+      "name": "Audric Estime",
+      "nfl_team": "NO",
+      "position": "RB"
     },
     {
       "espn_player_id": 4569987,
@@ -1194,7 +1200,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 76,
+    "waiver_bases_verified": 77,
     "warnings": []
   },
   "roster": [
@@ -1631,18 +1637,18 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-10-31T07:40:20.826000",
-      "base_salary": 0,
-      "espn_player_id": -16012,
+      "acquired_at": "2026-12-09T08:03:57.278000",
+      "base_salary": 5,
+      "espn_player_id": -16026,
       "kept_prior_year": false,
       "manager_id": "t12",
       "season": 2026,
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-12-03T23:07:57.361000",
+      "acquired_at": "2026-10-31T07:40:20.826000",
       "base_salary": 0,
-      "espn_player_id": 4040761,
+      "espn_player_id": -16012,
       "kept_prior_year": false,
       "manager_id": "t12",
       "season": 2026,
@@ -2333,9 +2339,9 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-11-25T08:44:56.178000",
+      "acquired_at": "2026-12-09T14:10:10.534000",
       "base_salary": 0,
-      "espn_player_id": -16028,
+      "espn_player_id": -16013,
       "kept_prior_year": false,
       "manager_id": "t6",
       "season": 2026,
@@ -2747,6 +2753,15 @@
       "source": "draft"
     },
     {
+      "acquired_at": "2026-12-09T14:14:07.699000",
+      "base_salary": 0,
+      "espn_player_id": 4569682,
+      "kept_prior_year": false,
+      "manager_id": "t8",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-11-22T12:34:04.348000",
       "base_salary": 0,
       "espn_player_id": 4600981,
@@ -2763,15 +2778,6 @@
       "manager_id": "t9",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-12-02T13:37:39.465000",
-      "base_salary": 0,
-      "espn_player_id": 3912547,
-      "kept_prior_year": false,
-      "manager_id": "t9",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-21T07:11:00.887000",
@@ -2826,6 +2832,15 @@
       "manager_id": "t9",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-09T19:01:57.269000",
+      "base_salary": 0,
+      "espn_player_id": 4426338,
+      "kept_prior_year": false,
+      "manager_id": "t9",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-11-24T08:00:35.575000",
