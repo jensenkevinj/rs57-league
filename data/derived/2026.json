@@ -105,12 +105,6 @@
       "position": "DEF"
     },
     {
-      "espn_player_id": -16014,
-      "name": "Rams D/ST",
-      "nfl_team": "LAR",
-      "position": "DEF"
-    },
-    {
       "espn_player_id": -16013,
       "name": "Raiders D/ST",
       "nfl_team": "LV",
@@ -541,6 +535,12 @@
       "name": "Chris Olave",
       "nfl_team": "NO",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4361529,
+      "name": "Isiah Pacheco",
+      "nfl_team": "DET",
+      "position": "RB"
     },
     {
       "espn_player_id": 4361579,
@@ -1214,15 +1214,6 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-10-28T07:50:10.060000",
-      "base_salary": 3,
-      "espn_player_id": -16014,
-      "kept_prior_year": false,
-      "manager_id": "t1",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 15,
       "espn_player_id": 16737,
@@ -1253,6 +1244,15 @@
       "acquired_at": "2026-11-18T09:02:19.824000",
       "base_salary": 0,
       "espn_player_id": 4035687,
+      "kept_prior_year": false,
+      "manager_id": "t1",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
+      "acquired_at": "2026-12-10T17:14:45.782000",
+      "base_salary": 0,
+      "espn_player_id": 4361529,
       "kept_prior_year": false,
       "manager_id": "t1",
       "season": 2026,
