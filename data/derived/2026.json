@@ -261,12 +261,6 @@
       "position": "RB"
     },
     {
-      "espn_player_id": 3116406,
-      "name": "Tyreek Hill",
-      "nfl_team": "FA",
-      "position": "WR"
-    },
-    {
       "espn_player_id": 3117251,
       "name": "Christian McCaffrey",
       "nfl_team": "SF",
@@ -963,6 +957,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4682745,
+      "name": "Jaylen Wright",
+      "nfl_team": "MIA",
+      "position": "RB"
+    },
+    {
       "espn_player_id": 4685247,
       "name": "Braelon Allen",
       "nfl_team": "NYJ",
@@ -1511,15 +1511,6 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-09-05T07:06:26.076000",
-      "base_salary": 0,
-      "espn_player_id": 3116406,
-      "kept_prior_year": false,
-      "manager_id": "t11",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 2,
       "espn_player_id": 3139477,
@@ -1608,6 +1599,15 @@
       "manager_id": "t11",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-11T21:17:50.321000",
+      "base_salary": 0,
+      "espn_player_id": 4682745,
+      "kept_prior_year": false,
+      "manager_id": "t11",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-04T02:31:43.289000",
