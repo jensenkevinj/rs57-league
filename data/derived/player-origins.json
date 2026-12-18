@@ -1079,6 +1079,11 @@
       "source": "draft_year"
     },
     {
+      "espn_player_id": 4601080,
+      "first_nfl_season": 2025,
+      "source": "first_stats_season"
+    },
+    {
       "espn_player_id": 4608686,
       "first_nfl_season": 2025,
       "source": "draft_year"

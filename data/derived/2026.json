@@ -99,12 +99,6 @@
       "position": "DEF"
     },
     {
-      "espn_player_id": -16021,
-      "name": "Eagles D/ST",
-      "nfl_team": "PHI",
-      "position": "DEF"
-    },
-    {
       "espn_player_id": -16020,
       "name": "Jets D/ST",
       "nfl_team": "NYJ",
@@ -114,6 +108,12 @@
       "espn_player_id": -16016,
       "name": "Vikings D/ST",
       "nfl_team": "MIN",
+      "position": "DEF"
+    },
+    {
+      "espn_player_id": -16012,
+      "name": "Chiefs D/ST",
+      "nfl_team": "KC",
       "position": "DEF"
     },
     {
@@ -181,12 +181,6 @@
       "name": "Davante Adams",
       "nfl_team": "LAR",
       "position": "WR"
-    },
-    {
-      "espn_player_id": 2576925,
-      "name": "Darren Waller",
-      "nfl_team": "CAR",
-      "position": "TE"
     },
     {
       "espn_player_id": 2577417,
@@ -937,6 +931,12 @@
       "name": "Pat Bryant",
       "nfl_team": "DEN",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4601080,
+      "name": "Raheim Sanders",
+      "nfl_team": "CLE",
+      "position": "RB"
     },
     {
       "espn_player_id": 4608686,
@@ -2483,9 +2483,9 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-12-04T23:21:13.187000",
-      "base_salary": 0,
-      "espn_player_id": -16021,
+      "acquired_at": "2026-12-18T08:24:37.301000",
+      "base_salary": 18,
+      "espn_player_id": -16012,
       "kept_prior_year": false,
       "manager_id": "t7",
       "season": 2026,
@@ -2508,15 +2508,6 @@
       "manager_id": "t7",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-11-22T17:45:29.841000",
-      "base_salary": 0,
-      "espn_player_id": 2576925,
-      "kept_prior_year": false,
-      "manager_id": "t7",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-30T07:47:38.561000",
@@ -2598,6 +2589,15 @@
       "manager_id": "t7",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-17T23:37:46.896000",
+      "base_salary": 0,
+      "espn_player_id": 4601080,
+      "kept_prior_year": false,
+      "manager_id": "t7",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-08T11:39:51.229000",
