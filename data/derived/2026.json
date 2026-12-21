@@ -471,12 +471,6 @@
       "position": "WR"
     },
     {
-      "espn_player_id": 4360248,
-      "name": "Kyle Pitts Sr.",
-      "nfl_team": "ATL",
-      "position": "TE"
-    },
-    {
       "espn_player_id": 4360310,
       "name": "Trevor Lawrence",
       "nfl_team": "JAX",
@@ -583,6 +577,12 @@
       "name": "Jaylen Waddle",
       "nfl_team": "DEN",
       "position": "WR"
+    },
+    {
+      "espn_player_id": 4372780,
+      "name": "Tommy Tremble",
+      "nfl_team": "CAR",
+      "position": "TE"
     },
     {
       "espn_player_id": 4373626,
@@ -1089,6 +1089,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4831959,
+      "name": "Eli Raridon",
+      "nfl_team": "NE",
+      "position": "TE"
+    },
+    {
       "espn_player_id": 4832800,
       "name": "Denzel Boston",
       "nfl_team": "CLE",
@@ -1200,7 +1206,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 78,
+    "waiver_bases_verified": 80,
     "warnings": []
   },
   "roster": [
@@ -2186,6 +2192,15 @@
       "source": "draft"
     },
     {
+      "acquired_at": "2026-12-21T00:33:41.861000",
+      "base_salary": 0,
+      "espn_player_id": 4831959,
+      "kept_prior_year": false,
+      "manager_id": "t4",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 4,
       "espn_player_id": 4870795,
@@ -2798,15 +2813,6 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 15,
-      "espn_player_id": 4360248,
-      "kept_prior_year": false,
-      "manager_id": "t9",
-      "season": 2026,
-      "source": "draft"
-    },
-    {
       "acquired_at": "2026-11-11T08:24:20.734000",
       "base_salary": 3,
       "espn_player_id": 4360635,
@@ -2832,6 +2838,15 @@
       "manager_id": "t9",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-20T16:41:52.977000",
+      "base_salary": 0,
+      "espn_player_id": 4372780,
+      "kept_prior_year": false,
+      "manager_id": "t9",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-12-09T19:01:57.269000",
