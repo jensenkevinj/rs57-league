@@ -240,15 +240,23 @@
         "t11"
       ],
       "WR Stud": [
-        "t10"
+        "t3"
       ]
     },
     "season": 2026,
-    "through_week": 13
+    "through_week": 14
   },
   "review": {
     "consolation_winner_manager_ids": [],
     "issues": [
+      {
+        "code": "consolation_seats_mismatch",
+        "manager_id": null,
+        "message": "6 franchises played the consolation ladder but none carries a final ranking, so its winner cannot be placed",
+        "position": null,
+        "severity": "review",
+        "week": null
+      },
       {
         "code": "tie_split",
         "manager_id": null,
@@ -340,7 +348,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
     ]
   },
   "standings": [
