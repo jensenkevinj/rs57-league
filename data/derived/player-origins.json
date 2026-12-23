@@ -1209,6 +1209,11 @@
       "source": "draft_year"
     },
     {
+      "espn_player_id": 4686728,
+      "first_nfl_season": 2025,
+      "source": "draft_year"
+    },
+    {
       "espn_player_id": 4688380,
       "first_nfl_season": 2025,
       "source": "draft_year"
@@ -1242,6 +1247,11 @@
       "espn_player_id": 4697815,
       "first_nfl_season": 2022,
       "source": "draft_year"
+    },
+    {
+      "espn_player_id": 4699354,
+      "first_nfl_season": 2026,
+      "source": "first_stats_season"
     },
     {
       "espn_player_id": 4701936,
@@ -1305,6 +1315,11 @@
     },
     {
       "espn_player_id": 4832955,
+      "first_nfl_season": 2026,
+      "source": "draft_year"
+    },
+    {
+      "espn_player_id": 4837248,
       "first_nfl_season": 2026,
       "source": "draft_year"
     },
