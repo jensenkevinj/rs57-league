@@ -405,6 +405,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "nfl_team": "ATL",
+      "position": "RB"
+    },
+    {
       "espn_player_id": 4241478,
       "name": "DeVonta Smith",
       "nfl_team": "PHI",
@@ -669,12 +675,6 @@
       "position": "WR"
     },
     {
-      "espn_player_id": 4429013,
-      "name": "Tank Bigsby",
-      "nfl_team": "PHI",
-      "position": "RB"
-    },
-    {
       "espn_player_id": 4429025,
       "name": "Quentin Johnston",
       "nfl_team": "LAC",
@@ -720,12 +720,6 @@
       "espn_player_id": 4429795,
       "name": "Jahmyr Gibbs",
       "nfl_team": "DET",
-      "position": "RB"
-    },
-    {
-      "espn_player_id": 4429939,
-      "name": "Jawhar Jordan",
-      "nfl_team": "HOU",
       "position": "RB"
     },
     {
@@ -1206,7 +1200,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 81,
+    "waiver_bases_verified": 80,
     "warnings": []
   },
   "roster": [
@@ -1272,15 +1266,6 @@
       "manager_id": "t1",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-12-24T16:37:39.006000",
-      "base_salary": 0,
-      "espn_player_id": 4429939,
-      "kept_prior_year": false,
-      "manager_id": "t1",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-11-07T08:40:23.801000",
@@ -1652,6 +1637,15 @@
       "source": "waiver"
     },
     {
+      "acquired_at": "2026-12-25T00:31:49.116000",
+      "base_salary": 0,
+      "espn_player_id": 4241474,
+      "kept_prior_year": false,
+      "manager_id": "t12",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 32,
       "espn_player_id": 4372016,
@@ -1677,15 +1671,6 @@
       "manager_id": "t12",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-12-24T13:54:31.527000",
-      "base_salary": 0,
-      "espn_player_id": 4429013,
-      "kept_prior_year": false,
-      "manager_id": "t12",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-10-19T07:53:57.503000",
