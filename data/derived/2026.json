@@ -993,6 +993,12 @@
       "position": "WR"
     },
     {
+      "espn_player_id": 4686658,
+      "name": "Mike Washington Jr.",
+      "nfl_team": "LV",
+      "position": "RB"
+    },
+    {
       "espn_player_id": 4686728,
       "name": "Gunnar Helm",
       "nfl_team": "TEN",
@@ -1200,7 +1206,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 80,
+    "waiver_bases_verified": 81,
     "warnings": []
   },
   "roster": [
@@ -1298,6 +1304,15 @@
       "acquired_at": "2026-09-23T07:39:15.773000",
       "base_salary": 2,
       "espn_player_id": 4685720,
+      "kept_prior_year": false,
+      "manager_id": "t1",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
+      "acquired_at": "2026-12-25T21:19:40.532000",
+      "base_salary": 0,
+      "espn_player_id": 4686658,
       "kept_prior_year": false,
       "manager_id": "t1",
       "season": 2026,
