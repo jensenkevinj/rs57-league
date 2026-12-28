@@ -729,12 +729,6 @@
       "position": "TE"
     },
     {
-      "espn_player_id": 4430539,
-      "name": "Brenton Strange",
-      "nfl_team": "JAX",
-      "position": "TE"
-    },
-    {
       "espn_player_id": 4430737,
       "name": "Kyren Williams",
       "nfl_team": "LAR",
@@ -769,6 +763,12 @@
       "name": "Tyler Warren",
       "nfl_team": "IND",
       "position": "TE"
+    },
+    {
+      "espn_player_id": 4431466,
+      "name": "Jordan Watkins",
+      "nfl_team": "SF",
+      "position": "WR"
     },
     {
       "espn_player_id": 4431611,
@@ -2741,9 +2741,9 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-11-01T16:57:31.680000",
+      "acquired_at": "2026-12-27T21:19:03.073000",
       "base_salary": 0,
-      "espn_player_id": 4430539,
+      "espn_player_id": 4431466,
       "kept_prior_year": false,
       "manager_id": "t8",
       "season": 2026,
