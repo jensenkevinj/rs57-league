@@ -244,7 +244,7 @@
       ]
     },
     "season": 2026,
-    "through_week": 14
+    "through_week": 15
   },
   "review": {
     "consolation_winner_manager_ids": [],
@@ -349,7 +349,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ]
   },
   "standings": [
