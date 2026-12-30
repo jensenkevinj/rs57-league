@@ -111,6 +111,12 @@
       "position": "DEF"
     },
     {
+      "espn_player_id": -16012,
+      "name": "Chiefs D/ST",
+      "nfl_team": "KC",
+      "position": "DEF"
+    },
+    {
       "espn_player_id": -16009,
       "name": "Packers D/ST",
       "nfl_team": "GB",
@@ -180,6 +186,12 @@
       "espn_player_id": 2577417,
       "name": "Dak Prescott",
       "nfl_team": "DAL",
+      "position": "QB"
+    },
+    {
+      "espn_player_id": 2969939,
+      "name": "Jameis Winston",
+      "nfl_team": "NYG",
       "position": "QB"
     },
     {
@@ -429,12 +441,6 @@
       "position": "RB"
     },
     {
-      "espn_player_id": 4243331,
-      "name": "Cade Otton",
-      "nfl_team": "TB",
-      "position": "TE"
-    },
-    {
       "espn_player_id": 4248528,
       "name": "Christian Watson",
       "nfl_team": "GB",
@@ -561,12 +567,6 @@
       "position": "RB"
     },
     {
-      "espn_player_id": 4372016,
-      "name": "Jaylen Waddle",
-      "nfl_team": "DEN",
-      "position": "WR"
-    },
-    {
       "espn_player_id": 4372780,
       "name": "Tommy Tremble",
       "nfl_team": "CAR",
@@ -606,6 +606,12 @@
       "espn_player_id": 4426338,
       "name": "Bo Nix",
       "nfl_team": "DEN",
+      "position": "QB"
+    },
+    {
+      "espn_player_id": 4426339,
+      "name": "Spencer Rattler",
+      "nfl_team": "NO",
       "position": "QB"
     },
     {
@@ -685,12 +691,6 @@
       "name": "Woody Marks",
       "nfl_team": "HOU",
       "position": "RB"
-    },
-    {
-      "espn_player_id": 4429084,
-      "name": "Anthony Richardson Sr.",
-      "nfl_team": "IND",
-      "position": "QB"
     },
     {
       "espn_player_id": 4429096,
@@ -825,12 +825,6 @@
       "position": "WR"
     },
     {
-      "espn_player_id": 4568024,
-      "name": "Josh Williams",
-      "nfl_team": "TB",
-      "position": "RB"
-    },
-    {
       "espn_player_id": 4568490,
       "name": "RJ Harvey",
       "nfl_team": "DEN",
@@ -924,12 +918,6 @@
       "espn_player_id": 4601080,
       "name": "Raheim Sanders",
       "nfl_team": "CLE",
-      "position": "RB"
-    },
-    {
-      "espn_player_id": 4608686,
-      "name": "Kyle Monangai",
-      "nfl_team": "CHI",
       "position": "RB"
     },
     {
@@ -1113,6 +1101,12 @@
       "position": "QB"
     },
     {
+      "espn_player_id": 4869132,
+      "name": "Reggie Virgil",
+      "nfl_team": "ARI",
+      "position": "WR"
+    },
+    {
       "espn_player_id": 4869645,
       "name": "Caleb Douglas",
       "nfl_team": "MIA",
@@ -1201,12 +1195,18 @@
       "name": "Harold Fannin Jr.",
       "nfl_team": "CLE",
       "position": "TE"
+    },
+    {
+      "espn_player_id": 5220680,
+      "name": "Ted Hurst III",
+      "nfl_team": "TB",
+      "position": "WR"
     }
   ],
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 81,
+    "waiver_bases_verified": 82,
     "warnings": []
   },
   "roster": [
@@ -1364,6 +1364,15 @@
       "source": "waiver"
     },
     {
+      "acquired_at": "2026-12-30T17:38:13.183000",
+      "base_salary": 0,
+      "espn_player_id": 2969939,
+      "kept_prior_year": false,
+      "manager_id": "t10",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-10-31T14:22:02.484000",
       "base_salary": 4,
       "espn_player_id": 2976212,
@@ -1448,15 +1457,6 @@
       "acquired_at": "2026-12-24T13:59:02.646000",
       "base_salary": 0,
       "espn_player_id": 4360516,
-      "kept_prior_year": false,
-      "manager_id": "t10",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
-      "acquired_at": "2026-12-16T08:45:19.288000",
-      "base_salary": 0,
-      "espn_player_id": 4429084,
       "kept_prior_year": false,
       "manager_id": "t10",
       "season": 2026,
@@ -1652,6 +1652,15 @@
       "source": "waiver"
     },
     {
+      "acquired_at": "2026-12-30T08:40:38.539000",
+      "base_salary": 10,
+      "espn_player_id": -16012,
+      "kept_prior_year": false,
+      "manager_id": "t12",
+      "season": 2026,
+      "source": "waiver"
+    },
+    {
       "acquired_at": "2026-12-25T00:31:49.116000",
       "base_salary": 0,
       "espn_player_id": 4241474,
@@ -1661,13 +1670,13 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 32,
-      "espn_player_id": 4372016,
+      "acquired_at": "2026-12-30T08:40:38.540000",
+      "base_salary": 0,
+      "espn_player_id": 4426339,
       "kept_prior_year": false,
       "manager_id": "t12",
       "season": 2026,
-      "source": "draft"
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-04T02:31:43.289000",
@@ -1722,15 +1731,6 @@
       "manager_id": "t12",
       "season": 2026,
       "source": "draft"
-    },
-    {
-      "acquired_at": "2026-10-01T07:17:59.167000",
-      "base_salary": 7,
-      "espn_player_id": 4608686,
-      "kept_prior_year": false,
-      "manager_id": "t12",
-      "season": 2026,
-      "source": "waiver"
     },
     {
       "acquired_at": "2026-09-05T07:06:26.076000",
@@ -2417,15 +2417,6 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-12-16T16:00:43.794000",
-      "base_salary": 0,
-      "espn_player_id": 4243331,
-      "kept_prior_year": false,
-      "manager_id": "t6",
-      "season": 2026,
-      "source": "waiver"
-    },
-    {
       "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 3,
       "espn_player_id": 4361050,
@@ -2471,18 +2462,18 @@
       "source": "draft"
     },
     {
-      "acquired_at": "2026-12-16T15:57:17.636000",
+      "acquired_at": "2026-11-14T21:03:05.640000",
       "base_salary": 0,
-      "espn_player_id": 4568024,
+      "espn_player_id": 4710855,
       "kept_prior_year": false,
       "manager_id": "t6",
       "season": 2026,
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-11-14T21:03:05.640000",
-      "base_salary": 0,
-      "espn_player_id": 4710855,
+      "acquired_at": "2026-12-30T08:40:38.540000",
+      "base_salary": 10,
+      "espn_player_id": 4869132,
       "kept_prior_year": false,
       "manager_id": "t6",
       "season": 2026,
@@ -2496,6 +2487,15 @@
       "manager_id": "t6",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-30T08:40:38.540000",
+      "base_salary": 0,
+      "espn_player_id": 5220680,
+      "kept_prior_year": false,
+      "manager_id": "t6",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-12-23T23:13:18.313000",

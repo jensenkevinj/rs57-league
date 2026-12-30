@@ -694,6 +694,11 @@
       "source": "draft_year"
     },
     {
+      "espn_player_id": 4426339,
+      "first_nfl_season": 2024,
+      "source": "draft_year"
+    },
+    {
       "espn_player_id": 4426348,
       "first_nfl_season": 2024,
       "source": "draft_year"
@@ -1325,6 +1330,11 @@
     },
     {
       "espn_player_id": 4837248,
+      "first_nfl_season": 2026,
+      "source": "draft_year"
+    },
+    {
+      "espn_player_id": 4869132,
       "first_nfl_season": 2026,
       "source": "draft_year"
     },
