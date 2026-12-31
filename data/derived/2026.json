@@ -87,12 +87,6 @@
       "position": "DEF"
     },
     {
-      "espn_player_id": -16024,
-      "name": "Chargers D/ST",
-      "nfl_team": "LAC",
-      "position": "DEF"
-    },
-    {
       "espn_player_id": -16023,
       "name": "Steelers D/ST",
       "nfl_team": "PIT",
@@ -108,6 +102,12 @@
       "espn_player_id": -16016,
       "name": "Vikings D/ST",
       "nfl_team": "MIN",
+      "position": "DEF"
+    },
+    {
+      "espn_player_id": -16013,
+      "name": "Raiders D/ST",
+      "nfl_team": "LV",
       "position": "DEF"
     },
     {
@@ -2498,9 +2498,9 @@
       "source": "waiver"
     },
     {
-      "acquired_at": "2026-12-23T23:13:18.313000",
+      "acquired_at": "2026-12-30T20:45:41.384000",
       "base_salary": 0,
-      "espn_player_id": -16024,
+      "espn_player_id": -16013,
       "kept_prior_year": false,
       "manager_id": "t7",
       "season": 2026,
