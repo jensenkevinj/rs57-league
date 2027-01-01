@@ -273,12 +273,6 @@
       "position": "WR"
     },
     {
-      "espn_player_id": 3128429,
-      "name": "Courtland Sutton",
-      "nfl_team": "DEN",
-      "position": "WR"
-    },
-    {
       "espn_player_id": 3139477,
       "name": "Patrick Mahomes",
       "nfl_team": "KC",
@@ -957,6 +951,12 @@
       "position": "RB"
     },
     {
+      "espn_player_id": 4685397,
+      "name": "Jordan James",
+      "nfl_team": "SF",
+      "position": "RB"
+    },
+    {
       "espn_player_id": 4685472,
       "name": "Tetairoa McMillan",
       "nfl_team": "CAR",
@@ -1206,7 +1206,7 @@
   "review": {
     "phase": [],
     "waiver_base_mismatches": [],
-    "waiver_bases_verified": 82,
+    "waiver_bases_verified": 83,
     "warnings": []
   },
   "roster": [
@@ -2373,15 +2373,6 @@
     },
     {
       "acquired_at": "2026-09-04T02:31:43.289000",
-      "base_salary": 14,
-      "espn_player_id": 3128429,
-      "kept_prior_year": false,
-      "manager_id": "t6",
-      "season": 2026,
-      "source": "draft"
-    },
-    {
-      "acquired_at": "2026-09-04T02:31:43.289000",
       "base_salary": 8,
       "espn_player_id": 3916148,
       "kept_prior_year": false,
@@ -2460,6 +2451,15 @@
       "manager_id": "t6",
       "season": 2026,
       "source": "draft"
+    },
+    {
+      "acquired_at": "2026-12-31T23:37:20.927000",
+      "base_salary": 0,
+      "espn_player_id": 4685397,
+      "kept_prior_year": false,
+      "manager_id": "t6",
+      "season": 2026,
+      "source": "waiver"
     },
     {
       "acquired_at": "2026-11-14T21:03:05.640000",
